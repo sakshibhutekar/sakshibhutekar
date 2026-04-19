@@ -1,0 +1,52 @@
+# Hi, I'm Sakshi Bhutekar 👋
+
+🎓 B.Tech CSE (AI/ML) — Maharashtra Institute of Technology, Chhatrapati Sambhaji Nagar  
+🌍 Chhatrapati Sambhaji Nagar, Maharashtra, India  
+📧 sakshibhutekar.work@gmail.com  
+
+---
+
+## 🚀 About Me
+
+I'm a third-year Computer Science student passionate about building AI systems that solve real-world problems.  
+I enjoy working across the full ML workflow — from data and model training to deployment.
+
+Currently exploring:
+- 🤖 Large Language Models & RAG Pipelines
+- 👁️ Computer Vision & Object Detection
+- 🌐 Multi-Agent AI Frameworks
+- 💚 AI for Social Good
+
+---
+
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat&logo=yolo&logoColor=black)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+---
+
+## 📌 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| 🏥 AshaAI | AI health assistant for rural ASHA workers — child malnutrition detection & multilingual chatbot | Gemini AI, FastAPI, Firebase, Flutter |
+| 🌫️ HetEvoAgent | Multi-agent AQI monitoring framework using satellite & IoT data | Python, Multi-Agent, ML |
+| 🔍 Visual Inspection Agent | Multimodal defect detection with YOLOv8 + LLaVA natural language explanations | YOLOv8, LLaVA, Ollama, Streamlit |
+| 💬 RAG PDF Chatbot | Fully local semantic Q&A over PDFs — sub 3 second response, zero external API | Llama-3.2, ChromaDB, Sentence Transformers |
+
+---
+
+## 📊 GitHub Stats
+
+![Sakshi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sakshibhutekar&show_icons=true&theme=tokyonight)
+
+---
+
+*Open to internship and research opportunities in ML, Computer Vision, and LLM applications.*
